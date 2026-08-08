@@ -5,14 +5,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>رفيقة 💜 | المنصة الرقمية الشاملة لمريضات الذئبة الحمراء 🦋</title>
+    <title>رفيقة 💜 | مشوارك مع الذئبة و أمراض المناعة الذاتية… مش لازم تمشيه لوحدك</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Cairo -->
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <!-- FontAwesome Icons CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- html2pdf.js CDN for REAL Client-Side PDF Generation -->
+    <!-- html2pdf.js CDN for PDF Download -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
 
     <script>
@@ -47,45 +47,51 @@
     </style>
 </head>
 
-<!-- SMOOTH MOUSE SCROLLING FIX (overflow-y-auto & pb-32) -->
 <body class="bg-warmBg min-h-screen flex flex-col pb-32 overflow-y-auto">
 
     <!-- ================= SPLASH / ONBOARDING SCREEN ================= -->
     <div id="splash-screen" class="fixed inset-0 bg-gradient-to-br from-lupus-900 via-lupus-800 to-lupus-700 text-white z-50 flex flex-col items-center justify-center p-6 text-center">
-        <div class="w-20 h-20 rounded-3xl bg-white/10 backdrop-blur-md flex items-center justify-center text-4xl mb-6 shadow-2xl border border-white/20 animate-bounce">
-            🦋
+        <div class="w-28 h-28 rounded-3xl bg-white/10 backdrop-blur-md flex items-center justify-center p-2 mb-6 shadow-2xl border border-white/20 animate-pulse">
+            <!-- Rafeeqa Main Logo -->
+            <img src="rafeeqa-logo.png" alt="رفيقة" class="w-full h-full object-contain drop-shadow" onerror="this.onerror=null; this.src='https://placehold.co/120x120/7E22CE/white?text=رفيقة';">
         </div>
-        <h1 class="text-4xl font-extrabold mb-3">رفيقة</h1>
-        <p class="text-lg text-lupus-100 font-medium mb-8 max-w-sm leading-relaxed">"رحلتك مع الذئبة… مش لازم تمشيها لوحدك."</p>
-        <button onclick="startJourney()" class="bg-white text-lupus-800 hover:bg-lupus-50 px-8 py-3.5 rounded-2xl font-bold text-base shadow-xl transition transform active:scale-95 flex items-center gap-2">
+        <h1 class="text-3xl font-extrabold mb-2">رفيقة 💜</h1>
+        <p class="text-base text-lupus-100 font-medium mb-8 max-w-sm leading-relaxed">"مشوارك مع الذئبة و أمراض المناعة الذاتية… مش لازم تمشيه لوحدك."</p>
+        <button onclick="startJourney()" class="bg-white text-lupus-800 hover:bg-lupus-50 px-8 py-3.5 rounded-2xl font-bold text-sm shadow-xl transition transform active:scale-95 flex items-center gap-2">
             <span>ابدئي رحلتك</span>
             <i class="fa-solid fa-arrow-left"></i>
         </button>
-        <p class="text-xs text-lupus-200/70 mt-8">نسخة تجريبية أولية حرة ببيانات محفوظة محلياً 🔒</p>
+        <p class="text-xs text-lupus-200/70 mt-8" منصة داعمة ومساحة آمنة لمحاربات الذئبة 🌸</p>
     </div>
 
     <!-- ================= TOP NAVIGATION HEADER ================= -->
-    <header class="bg-white/90 backdrop-blur-md border-b border-lupus-100 sticky top-0 z-40 px-4 py-3 shadow-sm">
+    <header class="bg-white/90 backdrop-blur-md border-b border-lupus-100 sticky top-0 z-40 px-4 py-2.5 shadow-sm">
         <div class="max-w-4xl mx-auto flex items-center justify-between">
             <div class="flex items-center gap-3 cursor-pointer" onclick="navigateTo('home')">
-                <div class="w-10 h-10 rounded-2xl bg-lupus-100 flex items-center justify-center text-lupus-700 text-2xl shadow-inner">🦋</div>
+                <div class="w-10 h-10 rounded-xl overflow-hidden bg-lupus-50 flex items-center justify-center border border-lupus-200">
+                    <img src="rafeeqa-logo.png" alt="رفيقة" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/40x40/7E22CE/white?text=رفيقة';">
+                </div>
                 <div>
-                    <h1 class="text-xl font-extrabold text-lupus-800 leading-none">رفيقة</h1>
-                    <p class="text-[11px] text-lupus-600 font-semibold mt-0.5">جنبك في كل خطوة مع الذئبة الحمراء</p>
+                    <h1 class="text-lg font-extrabold text-lupus-800 leading-none">رفيقة</h1>
+           
+        <p class="text-base text-lupus-100 font-medium mb-8 max-w-sm leading-relaxed">"مشوارك مع الذئبة و أمراض المناعة الذاتية… مش لازم تمشيه لوحدك."</p>
                 </div>
             </div>
 
             <div class="flex items-center gap-2">
-                <!-- User Account Profile Button -->
-                <button onclick="openProfileModal()" class="bg-lupus-50 hover:bg-lupus-100 text-lupus-800 border border-lupus-200 text-xs px-3 py-1.5 rounded-full font-bold flex items-center gap-1.5 transition">
-                    <i class="fa-solid fa-id-card-clip text-lupus-600"></i>
-                    <span id="nav-user-name">بروفايلي</span>
+                <button onclick="navigateTo('about')" class="bg-lupus-50 hover:bg-lupus-100 text-lupus-800 border border-lupus-200 text-xs px-3 py-1.5 rounded-full font-bold transition">
+                    عن رفيقة 💜
                 </button>
 
-                <!-- Urgent Help Button -->
+                <button onclick="navigateTo('profile')" class="bg-lupus-50 hover:bg-lupus-100 text-lupus-800 border border-lupus-200 text-xs px-3 py-1.5 rounded-full font-bold flex items-center gap-1 transition">
+                    <i class="fa-solid fa-user text-lupus-600"></i>
+                    <span id="nav-user-name">حسابي</span>
+                </button>
+
                 <button onclick="openEmergencyModal()" class="bg-rose-50 hover:bg-rose-100 text-rose-600 border border-rose-200 text-xs px-3 py-1.5 rounded-full font-bold flex items-center gap-1 transition shadow-sm">
                     <i class="fa-solid fa-triangle-exclamation text-rose-500"></i>
-                    <span>🚨 محتاجة مساعدة دلوقتي؟</span>
+                    <span class="hidden sm:inline">🚨 محتاجة مساعدة دلوقتي؟</span>
+                    <span class="sm:hidden">طوارئ</span>
                 </button>
             </div>
         </div>
@@ -94,22 +100,22 @@
     <!-- ================= MAIN CONTAINER ================= -->
     <main class="max-w-4xl mx-auto px-4 py-6 flex-1 w-full">
 
-        <!-- Real Storage Status Banner -->
-        <div class="bg-emerald-50 border-r-4 border-emerald-500 p-3 rounded-xl mb-6 text-xs text-emerald-900 flex items-center justify-between shadow-sm">
+        <!-- Banner Disclaimer -->
+        <div class="bg-lupus-50 border-r-4 border-lupus-500 p-3 rounded-xl mb-6 text-xs text-lupus-900 flex items-center justify-between shadow-sm">
             <div class="flex items-center gap-2">
-                <i class="fa-solid fa-floppy-disk text-emerald-600 text-base"></i>
-                <span><strong>سجلاتك الحقيقية المحفوظة:</strong> يومياتك وأدويتك وملاحظاتك تُحفظ على جهازك تلقائياً وبأمان.</span>
+                <i class="fa-solid fa-shield-heart text-lupus-600 text-base"></i>
+                <span><strong>منصة داعمة وتوعوية:</strong> رفيقة تهدف لمساندتك وتنظيم معلوماتك، ولا تقدم تشخيصاً طبياً ولا تستبدل طبيبك المتابع.</span>
             </div>
-            <span id="saved-logs-count" class="bg-emerald-200 text-emerald-900 font-bold px-2.5 py-0.5 rounded-full text-[10px]">0 سجل محلي</span>
+            <button onclick="navigateTo('privacy')" class="text-lupus-700 font-bold underline text-[11px] whitespace-nowrap">الخصوصية</button>
         </div>
 
         <div id="app-views">
 
-            <!-- ================= 1. HOME SCREEN ================= -->
+            <!-- ================= HOME SCREEN ================= -->
             <section id="view-home" class="space-y-6">
                 <!-- Welcome Card -->
                 <div class="bg-gradient-to-r from-lupus-800 to-lupus-600 text-white p-6 rounded-3xl shadow-md relative overflow-hidden">
-                    <div class="absolute -left-4 -bottom-4 opacity-10 text-9xl select-none">🦋</div>
+                    <div class="absolute -left-4 -bottom-4 opacity-10 text-9xl select-none">💜</div>
                     <h2 class="text-2xl font-bold mb-1">أهلًا بيكي في رفيقة 💜</h2>
                     <p class="text-sm text-lupus-100 mb-4">إيه أخبارك النهارده يا <span id="home-user-name" class="underline decoration-lupus-300">مريم</span>؟</p>
                     
@@ -134,7 +140,7 @@
                             <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl shadow-inner">🩺</div>
                             <div>
                                 <h3 class="font-bold text-gray-800">اطمني</h3>
-                                <p class="text-xs text-gray-500 mt-0.5">تقييم استرشادي مبسط للأعراض وتوجيه لطبيبك</p>
+                                <p class="text-xs text-gray-500 mt-0.5">تقييم أولي استرشادي للأعراض وتوجيه لطبيبك</p>
                             </div>
                         </div>
                         <i class="fa-solid fa-chevron-left text-gray-300 group-hover:text-lupus-600 transition"></i>
@@ -146,7 +152,7 @@
                             <div class="w-12 h-12 rounded-2xl bg-lupus-100 text-lupus-700 flex items-center justify-center text-xl shadow-inner">📊</div>
                             <div>
                                 <h3 class="font-bold text-gray-800">أخبار صحتك</h3>
-                                <p class="text-xs text-gray-500">تتبع كامل للأجهزة الـ 8 بجميع مضاعفاتها + تحاليل وأدوية</p>
+                                <p class="text-xs text-gray-500">تتبع الأعراض اليومية والأدوية والتحاليل وملخص الطبيب</p>
                             </div>
                         </div>
                         <i class="fa-solid fa-chevron-left text-gray-300 group-hover:text-lupus-600 transition"></i>
@@ -158,7 +164,7 @@
                             <div class="w-12 h-12 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center text-xl shadow-inner">🤍</div>
                             <div>
                                 <h3 class="font-bold text-gray-800">لست وحدك</h3>
-                                <p class="text-xs text-gray-500">مساعد ذكي تفاعلي وردود إنسانية حسب مشاعرك وشكواك</p>
+                                <p class="text-xs text-gray-500">مساحة دعم ونفحات أمل وجروب الواتساب المباشر</p>
                             </div>
                         </div>
                         <i class="fa-solid fa-chevron-left text-gray-300 group-hover:text-lupus-600 transition"></i>
@@ -170,7 +176,7 @@
                             <div class="w-12 h-12 rounded-2xl bg-fuchsia-100 text-fuchsia-700 flex items-center justify-center text-xl shadow-inner">👭</div>
                             <div>
                                 <h3 class="font-bold text-gray-800">سوا (المنتدى)</h3>
-                                <p class="text-xs text-gray-500">منشورات، تعليقات حقيقية، دعم، ونشر مجهول</p>
+                                <p class="text-xs text-gray-500">منتدى محمي بمستويات نشر وتفاعل مجهول وعام</p>
                             </div>
                         </div>
                         <i class="fa-solid fa-chevron-left text-gray-300 group-hover:text-lupus-600 transition"></i>
@@ -182,7 +188,7 @@
                             <div class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-xl shadow-inner">🫂</div>
                             <div>
                                 <h3 class="font-bold text-gray-800">وصال</h3>
-                                <p class="text-xs text-gray-500">إضافة رفيقاتك الحقيقيات وتواصل آمن ومحفوظ</p>
+                                <p class="text-xs text-gray-500">مطابقة تجريبية قائمة على اهتمامات المريضات</p>
                             </div>
                         </div>
                         <i class="fa-solid fa-chevron-left text-gray-300 group-hover:text-lupus-600 transition"></i>
@@ -194,7 +200,7 @@
                             <div class="w-12 h-12 rounded-2xl bg-orange-100 text-orange-700 flex items-center justify-center text-xl shadow-inner">📚</div>
                             <div>
                                 <h3 class="font-bold text-gray-800">اتعلمي مرضك</h3>
-                                <p class="text-xs text-gray-500">7 اختبارات متقدمة، 8 أساطير وحقائق، فيديوهات وأدلة</p>
+                                <p class="text-xs text-gray-500">مكتبة توعوية، اختبارات، وأساطير وحقائق معتمدة</p>
                             </div>
                         </div>
                         <i class="fa-solid fa-chevron-left text-gray-300 group-hover:text-lupus-600 transition"></i>
@@ -212,6 +218,41 @@
                         </div>
                     </div>
                     <button onclick="openEmergencyModal()" class="bg-rose-600 text-white px-4 py-2 rounded-xl text-xs font-bold hover:bg-rose-700 transition">فتح الطوارئ</button>
+                </div>
+            </section>
+
+            <!-- ================= SECTION: عن رفيقة ================= -->
+            <section id="view-about" class="hidden space-y-6">
+                <button onclick="navigateTo('home')" class="text-xs font-bold text-lupus-700 flex items-center gap-1">
+                    <i class="fa-solid fa-arrow-right"></i> الرجوع للرئيسية
+                </button>
+
+                <div class="bg-white p-6 rounded-3xl border border-lupus-200 shadow-sm space-y-6">
+                    <div class="flex items-center gap-4 border-b border-lupus-100 pb-4">
+                        <div class="w-16 h-16 rounded-2xl overflow-hidden bg-lupus-50 border border-lupus-200 flex-shrink-0">
+                            <img src="rafeeqa-logo.png" alt="رفيقة" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/80x80/7E22CE/white?text=رفيقة';">
+                        </div>
+                        <div>
+                            <h2 class="text-xl font-extrabold text-lupus-800">عن رفيقة 💜</h2>
+                            <p class="text-xs text-lupus-600 font-semibold">مشوارك مع الذئبة و أمراض المناعة الذاتية… مش لازم تمشيه لوحدك.</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 text-xs text-gray-700 leading-relaxed font-semibold">
+                        <p class="bg-lupus-50 p-4 rounded-2xl border border-lupus-100">
+                            «رفيقة هي منصة داعمة لمريضات الذئبة و أمراض المناعة الذاتية ، هدفها أن تجمع في مكان واحد التوعية، متابعة الحالة، الدعم النفسي، التواصل بين المريضات، والمعلومات الموثوقة.»
+                        </p>
+                        <p class="bg-warmBg p-4 rounded-2xl border border-gray-100">
+                            «رفيقة لا تهدف إلى تشخيص المرض أو استبدال الطبيب، لكنها تساعد المريضة على فهم حالتها، متابعة يومها، الاستعداد لزيارة الطبيب، والوصول إلى الدعم والمعلومة المناسبة.»
+                        </p>
+                        <p class="bg-lupus-50/50 p-4 rounded-2xl border border-lupus-100 text-lupus-900 font-bold">
+                            «رفيقة بدأت من فكرة بسيطة: إن مريضة الذئبة و الأمراض المناعية محتاجة تحس إنها مش لوحدها.»
+                        </p>
+                    </div>
+
+                    <div class="text-center pt-4 border-t border-lupus-100 font-bold text-sm text-lupus-800">
+                        «رفيقة… لأنك مش مضطرة تمشي الرحلة لوحدك. 💜»
+                    </div>
                 </div>
             </section>
 
@@ -298,7 +339,7 @@
 
                     <button onclick="calculateACRScreening()" class="w-full bg-lupus-700 text-white py-3.5 rounded-2xl font-bold hover:bg-lupus-800 transition shadow-md flex items-center justify-center gap-2">
                         <i class="fa-solid fa-calculator"></i>
-                        عرض النتيجة التوجيهية
+                        ابدئي التقييم
                     </button>
 
                     <!-- RESULT PANEL -->
@@ -307,8 +348,8 @@
                         <p id="assess-desc" class="text-gray-700 leading-relaxed"></p>
 
                         <div class="bg-white p-3 rounded-xl border border-gray-200 text-gray-600 space-y-1">
-                            <p class="font-bold text-lupus-900">📌 تنبيه يهمك:</p>
-                            <p class="text-[11px]">"هذا التقييم لا يشخّص الذئبة ولا يغني عن تقييم الطبيب."</p>
+                            <p class="font-bold text-lupus-900">📌 تنبيه طبي مهم:</p>
+                            <p class="text-[11px]">«هذا التقييم لا يُشخّص الذئبة ولا يغني عن تقييم الطبيب.»</p>
                         </div>
 
                         <div class="pt-2 flex flex-wrap gap-2">
@@ -319,7 +360,7 @@
                 </div>
             </section>
 
-            <!-- ================= 3. SECTION: أخبار صحتك (CHECK-IN, DASHBOARD, LABS, MEDS, DOCTOR SUMMARY) ================= -->
+            <!-- ================= 3. SECTION: أخبار صحتك ================= -->
             <section id="view-tracker" class="hidden space-y-6">
                 <button onclick="navigateTo('home')" class="text-xs font-bold text-lupus-700 flex items-center gap-1">
                     <i class="fa-solid fa-arrow-right"></i> الرجوع للرئيسية
@@ -362,7 +403,7 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div class="bg-lupus-50 p-4 rounded-2xl border border-lupus-100">
                             <div class="flex justify-between text-xs mb-2 font-bold text-lupus-900">
-                                <span>طاقتك النهاردة؟ (مستوى الإرهاق):</span>
+                                <span>طاقتك النهاردة؟ (مستوى الإرهاق 1-10):</span>
                                 <span id="fatigue-val" class="text-lupus-700 font-extrabold">5 / 10</span>
                             </div>
                             <input type="range" id="fatigue-slider" min="1" max="10" value="5" oninput="document.getElementById('fatigue-val').innerText = this.value + ' / 10'" class="w-full accent-lupus-700">
@@ -370,14 +411,14 @@
 
                         <div class="bg-lupus-50 p-4 rounded-2xl border border-lupus-100">
                             <div class="flex justify-between text-xs mb-2 font-bold text-lupus-900">
-                                <span>الألم اليوم؟:</span>
+                                <span>الألم اليوم؟ (1-10):</span>
                                 <span id="pain-val" class="text-lupus-700 font-extrabold">3 / 10</span>
                             </div>
                             <input type="range" id="pain-slider" min="1" max="10" value="3" oninput="document.getElementById('pain-val').innerText = this.value + ' / 10'" class="w-full accent-lupus-700">
                         </div>
                     </div>
 
-                    <!-- Sleep & Mood Radio Selection (INTERACTIVE ICONS UPGRADE) -->
+                    <!-- Sleep & Mood Radio Selection -->
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
                         <div class="space-y-1">
                             <label class="font-bold text-gray-800 text-xs block">جودة النوم اليوم:</label>
@@ -488,7 +529,7 @@
                     </div>
                 </div>
 
-                <!-- SUB-TAB 5: DOCTOR SUMMARY (جهة ملخصي للطبيب) WITH REAL PDF GENERATION -->
+                <!-- SUB-TAB 5: DOCTOR SUMMARY (جهزي ملخصي للطبيب) WITH REAL PDF DOWNLOAD -->
                 <div id="tracker-subtab-doctor-summary" class="hidden space-y-4">
                     <div class="bg-white p-6 rounded-3xl border border-lupus-200 shadow-sm space-y-5">
                         <div class="flex justify-between items-center border-b pb-3">
@@ -498,11 +539,11 @@
                             </div>
                             <button onclick="downloadDoctorReportPDF()" class="bg-lupus-700 text-white px-4 py-2 rounded-xl text-xs font-bold hover:bg-lupus-800 shadow flex items-center gap-1.5">
                                 <i class="fa-solid fa-file-pdf"></i>
-                                تحميل التقرير PDF 🖨️
+                                طباعة / حفظ كـ PDF 🖨️
                             </button>
                         </div>
 
-                        <!-- Printable PDF Target Container with Improved Medical Styling -->
+                        <!-- Printable PDF Target Container -->
                         <div id="printable-doctor-report" class="space-y-4 text-xs text-gray-700 p-5 bg-white rounded-2xl border border-gray-200 shadow-sm">
                             <div id="dynamic-report-content" class="space-y-4"></div>
                         </div>
@@ -529,7 +570,7 @@
                         </div>
                         <button onclick="downloadDoctorReportPDF()" class="bg-lupus-700 text-white px-4 py-2 rounded-xl text-xs font-bold hover:bg-lupus-800 transition flex items-center gap-1.5 shadow">
                             <i class="fa-solid fa-file-pdf"></i>
-                            تحميل التقرير PDF 🖨️
+                            طباعة / حفظ كـ PDF 🖨️
                         </button>
                     </div>
 
@@ -537,18 +578,54 @@
                 </div>
             </section>
 
-            <!-- ================= 5. SECTION: لست وحدك (SMART DYNAMIC AI CHAT) ================= -->
-            <section id="view-chat" class="hidden space-y-4">
+            <!-- ================= 5. SECTION: لست وحدك (SMART DYNAMIC AI CHAT + LEST WAHDAK INITIATIVE) ================= -->
+            <section id="view-chat" class="hidden space-y-6">
                 <button onclick="navigateTo('home')" class="text-xs font-bold text-lupus-700 flex items-center gap-1">
                     <i class="fa-solid fa-arrow-right"></i> الرجوع للرئيسية
                 </button>
 
+                <!-- LEST WAHDAK INITIATIVE HEADER & LOGO CARD -->
+                <div class="bg-white p-6 rounded-3xl border border-lupus-200 shadow-sm space-y-5">
+                    <div class="flex items-center gap-4 border-b border-lupus-100 pb-4">
+                        <div class="w-16 h-16 rounded-2xl overflow-hidden bg-lupus-50 border border-lupus-200 flex-shrink-0">
+                            <img src="lest-wahdak-logo.png" alt="لست وحدك" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/80x80/7E22CE/white?text=لست+وحدك';">
+                        </div>
+                        <div>
+                            <h2 class="text-xl font-extrabold text-lupus-800">مبادرة «لست وحدك» 💜</h2>
+                            <p class="text-xs text-lupus-600 font-bold mt-0.5">معاً.. نتعافى، نتعلم، وننقدم — مبادرة لدعم مرضى جميع الأمراض المناعية</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-lupus-50 p-4 rounded-2xl border border-lupus-100 space-y-2 text-xs text-lupus-900 leading-relaxed font-semibold">
+                        <p>«من فكرة لست وحدك بدأت رفيقة، والهدف إن كل مريضة تلاقي مكان آمن تسمع فيه وتتحس إنها مفهومة.»</p>
+                        <p class="text-gray-600 font-normal">«لو محتاجة تتكلمي مع ناس فاهمينك بجد، تقدري تنضمي لمجموعة لست وحدك على واتساب، وهي المجموعة التي بدأت منها فكرة رفيقة.»</p>
+                    </div>
+
+                    <!-- Real WhatsApp Group Link & Real Contacts -->
+                    <div class="bg-emerald-50 border border-emerald-200 p-4 rounded-2xl space-y-3 text-xs">
+                        <div class="flex items-center justify-between flex-wrap gap-2">
+                            <span class="font-bold text-emerald-900 text-sm">«مجتمع لست وحدك على واتساب» 💜</span>
+                            <a href="https://chat.whatsapp.com/LTBPRdOL1lb7OBT8Lf9ALH?s=cl&p=a&mlu=0" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2 rounded-xl transition flex items-center gap-2 shadow">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>انضمي لجروب لست وحدك على واتساب</span>
+                            </a>
+                        </div>
+                        
+                        <div class="pt-2 border-t border-emerald-200/60 text-[11px] text-emerald-950 font-semibold space-y-1">
+                            <p>📞 للتواصل المباشر مع إدارة المبادرة:</p>
+                            <p>• مريم همام: <a href="tel:01141709571" class="underline font-bold text-emerald-800">01141709571</a></p>
+                            <p>• نور محمد: <a href="tel:01289445206" class="underline font-bold text-emerald-800">01289445206</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CHATBOT & FADHFDHA INTERFACE -->
                 <div class="bg-white rounded-3xl border border-lupus-200 shadow-sm h-[480px] flex flex-col overflow-hidden">
                     <div class="bg-lupus-100 p-4 border-b border-lupus-200 flex items-center gap-3">
-                        <div class="w-9 h-9 rounded-full bg-lupus-700 text-white flex items-center justify-center font-bold text-sm">🦋</div>
+                        <div class="w-9 h-9 rounded-full bg-lupus-700 text-white flex items-center justify-center font-bold text-sm">💜</div>
                         <div>
                             <h3 class="font-bold text-lupus-900 text-sm">رفيقة - مساعدتك النفسية والداعمة الذكية</h3>
-                            <p class="text-[10px] text-lupus-700 font-semibold">"إحنا هنا نسمعك 💜" (رفيقة أداة دعم وليست طبيباً أو معالجاً نفسياً)</p>
+                            <p class="text-[10px] text-lupus-700 font-semibold">"إحنا هنا نسمعك 💜" (أنا رفيقة دعم، ولست طبيبة أو معالجة نفسية)</p>
                         </div>
                     </div>
 
@@ -559,8 +636,8 @@
                     </div>
 
                     <div id="chat-messages" class="flex-1 p-4 overflow-y-auto space-y-3 bg-warmBg text-xs">
-                        <div class="bg-white p-3 rounded-2xl rounded-tr-none border border-gray-100 max-w-[85%] text-gray-700 shadow-sm">
-                            أهلاً بيكي يا رفيقتي 🌸 أنا هنا عشان أسمعك لو حاسة بإرهاق أو حابة تفضفضي عن مشاعرك أو أسئلتك النهاردة.. طمنيني عليكي؟
+                        <div class="bg-white p-3 rounded-2xl rounded-tr-none border border-gray-100 max-w-[85%] text-gray-700 shadow-sm leading-relaxed">
+                            أهلاً بيكي يا رفيقتي 🌸 أنا رفيقة دعم، ولست طبيبة أو معالجة نفسية. أنا هنا عشان أسمعك بكل محبة وبدون أحكام.. طمنيني عليكي؟
                         </div>
                     </div>
 
@@ -571,7 +648,7 @@
                 </div>
             </section>
 
-            <!-- ================= 6. SECTION: سوا (FULL INTERACTIVE FORUM WITH COMMENTS) ================= -->
+            <!-- ================= 6. SECTION: سوا (FULL INTERACTIVE FORUM) ================= -->
             <section id="view-forum" class="hidden space-y-4">
                 <button onclick="navigateTo('home')" class="text-xs font-bold text-lupus-700 flex items-center gap-1">
                     <i class="fa-solid fa-arrow-right"></i> الرجوع للرئيسية
@@ -983,6 +1060,24 @@
         </div>
     </nav>
 
+    <!-- FOOTER WITH COPYRIGHT -->
+    <footer class="bg-white border-t border-lupus-100 py-6 px-4 text-center text-xs text-gray-500 mt-auto">
+        <div class="max-w-4xl mx-auto space-y-3">
+            <div class="flex justify-center items-center gap-2">
+                <div class="w-6 h-6 rounded-lg overflow-hidden bg-lupus-50 border border-lupus-200 flex-shrink-0">
+                    <img src="rafeeqa-logo.png" alt="رفيقة" class="w-full h-full object-contain" onerror="this.onerror=null; this.src='https://placehold.co/30x30/7E22CE/white?text=رفيقة';">
+                </div>
+                <span class="font-bold text-lupus-800">رفيقة 💜 — مشوارك مع الذئبة و أمراض المناعة الذاتية… مش لازم تمشيه لوحدك.</span>
+            </div>
+            <p class="text-[11px] text-gray-500 font-semibold">
+                © رفيقة | تصميم وتطوير: <span class="text-lupus-800 font-bold">Nour Mohamed</span> | جميع الحقوق محفوظة
+            </p>
+            <p class="text-[10px] text-gray-400 max-w-md mx-auto leading-relaxed">
+                رفيقة — نسخة تجريبية أولية Front-End. هذه المنصة لا تقدم تشخيصًا أو علاجًا طبيًا، ولا تغني عن الطبيب.
+            </p>
+        </div>
+    </footer>
+
     <!-- EXHAUSTIVE SYSTEM ENGINE & LOGIC -->
     <script>
         const EXHAUSTIVE_SYSTEMS = [
@@ -1213,7 +1308,7 @@
                 </div>
 
                 <div class="bg-amber-50 p-3 rounded-2xl border border-amber-200 text-amber-900 leading-relaxed">
-                    💡 <strong>ملاحظة رفيقة:</strong> لاحظنا تغيرًا عن نمطك المعتاد. قد يكون من المفيد التواصل مع طبيبك إذا استمرت الأعراض أو زادت.
+                    💡 <strong>ملاحظة رفيقة:</strong> لاحظنا تغيرًا عن نمطك المعتاد. قد يكون من المفيد متابعة الأعراض والتواصل مع طبيبك إذا استمرت أو زادت.
                 </div>`;
         }
 
@@ -1364,7 +1459,7 @@
                 container.innerHTML = `
                     <div class="border-b border-lupus-200 pb-3 mb-3 flex justify-between items-center">
                         <div>
-                            <h3 class="font-bold text-lupus-900 text-sm">تقرير المتابعة الطبية لزيارة الطبيب 🦋</h3>
+                            <h3 class="font-bold text-lupus-900 text-sm">تقرير المتابعة الطبية لزيارة الطبيب 💜</h3>
                             <p class="text-[11px] text-gray-500">منصة رفيقة - ملخص حالة المريضة: <strong>${patientName}</strong></p>
                         </div>
                         <span class="text-[10px] text-lupus-700 bg-lupus-100 px-2.5 py-1 rounded-full font-bold">${new Date().toISOString().split('T')[0]}</span>
@@ -1774,7 +1869,7 @@
         }
 
         function navigateTo(viewId) {
-            ['home', 'assess', 'tracker', 'doctor-report', 'chat', 'forum', 'connect', 'learn', 'profile', 'privacy'].forEach(id => {
+            ['home', 'assess', 'tracker', 'doctor-report', 'chat', 'forum', 'connect', 'learn', 'profile', 'privacy', 'about'].forEach(id => {
                 const el = document.getElementById(`view-${id}`);
                 if (el) el.classList.add('hidden');
             });
@@ -1809,5 +1904,4 @@
     </script>
 </body>
 </html>
-
 
